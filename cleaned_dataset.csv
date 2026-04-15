@@ -1,0 +1,254 @@
+StudentID,Name,Age,Gender,Department,CGPA,Attendance(%),InternshipDone,PlacementStatus,Salary(LPA)
+S0002,Student_2,21.0,Male,CIVIL,8.78,73.9,,Placed,16.92
+S0004,Student_4,24.0,Female,CSE,8.52,86.5,Yes,Not Placed,8.73
+S0006,Student_6,25.0,Female,,5.68,71.5,No,,16.13
+S0007,Student_7,22.0,Female,ECE,5.07,66.4,No,Placed,7.5
+S0008,Student_8,22.0,Female,CSE,6.75,64.0,Yes,,13.97
+S0009,Student_9,24.0,Male,CIVIL,7.95,73.6,,Placed,13.13
+S0011,Student_11,20.0,Male,,7.19,50.9,No,Placed,9.24
+S0012,Student_12,24.0,,CSE,9.52,91.7,No,Placed,8.84
+S0013,Student_13,20.0,Female,,6.74,96.8,,,13.49
+S0014,Student_14,20.0,Female,CSE,7.57,,,,10.52
+S0016,Student_16,22.0,Male,CSE,6.98,78.6,No,,14.38
+S0017,Student_17,21.0,Male,ECE,8.11,64.5,,Placed,4.19
+S0020,Student_20,20.0,,ECE,5.74,83.0,Yes,Not Placed,13.08
+S0021,Student_21,23.0,Male,CIVIL,9.63,79.5,Yes,Placed,14.56
+S0022,Student_22,22.0,Female,CSE,7.46,41.6,No,,6.92
+S0023,Student_23,19.0,Female,ECE,6.29,53.3,No,Placed,10.77
+S0024,Student_24,25.0,Male,CSE,7.3,53.9,,Not Placed,6.24
+S0025,Student_25,21.0,Female,MECH,9.9,80.3,Yes,Placed,3.89
+S0026,Student_26,23.0,Male,MECH,7.46,41.2,Yes,Placed,9.43
+S0027,Student_27,23.0,Female,CSE,6.64,46.2,No,,9.17
+S0028,Student_28,19.0,Male,CIVIL,8.17,88.0,Yes,,19.92
+S0029,Student_29,25.0,Male,CIVIL,6.2,50.7,No,Not Placed,10.59
+S0030,Student_30,21.0,Female,CSE,5.38,79.2,No,Placed,8.67
+S0032,Student_32,18.0,Male,MECH,5.64,46.0,,,4.51
+S0033,Student_33,21.0,Male,CIVIL,5.76,54.6,,Placed,19.35
+S0034,Student_34,19.0,Female,CSE,5.69,83.3,No,Placed,13.79
+S0035,Student_35,23.0,Male,,8.2,91.3,No,Placed,15.83
+S0036,Student_36,22.0,Male,CIVIL,5.91,89.8,No,,5.9
+S0037,Student_37,21.0,Female,ECE,6.73,63.8,No,Not Placed,9.96
+S0038,Student_38,18.0,Male,,9.48,80.1,No,Not Placed,10.19
+S0039,Student_39,18.0,Male,CIVIL,7.37,52.3,Yes,Placed,16.97
+S0040,Student_40,20.0,Female,MECH,8.34,,Yes,Not Placed,3.02
+S0041,Student_41,20.0,Female,ECE,5.86,93.8,No,,8.11
+S0042,Student_42,,Male,,5.96,40.8,Yes,,19.68
+S0043,Student_43,19.0,Female,CSE,5.2,45.1,No,Not Placed,11.07
+S0044,Student_44,25.0,Female,CSE,5.84,52.5,Yes,Not Placed,9.5
+S0045,Student_45,21.0,Male,MECH,6.39,41.6,No,Placed,5.04
+S0046,Student_46,21.0,Female,CIVIL,5.89,50.9,Yes,Not Placed,19.56
+S0047,Student_47,25.0,Female,CSE,5.44,75.0,No,Placed,3.34
+S0048,Student_48,24.0,Male,CIVIL,5.6,65.3,No,Placed,15.53
+S0049,Student_49,23.0,Female,MECH,7.3,93.6,,,16.07
+S0050,Student_50,23.0,Male,CSE,6.03,89.0,No,,7.14
+S0051,Student_51,24.0,Female,CIVIL,6.82,60.5,No,,14.42
+S0052,Student_52,23.0,,CSE,7.52,55.6,Yes,,4.58
+S0053,Student_53,20.0,,,8.45,62.8,Yes,Not Placed,7.37
+S0054,Student_54,21.0,Male,CSE,5.2,75.4,No,,16.39
+S0055,Student_55,24.0,Male,,9.0,56.1,,Not Placed,17.7
+S0057,Student_57,25.0,Male,CSE,5.41,64.6,,Not Placed,11.62
+S0058,Student_58,18.0,Male,ECE,9.37,73.1,Yes,Placed,5.71
+S0059,Student_59,20.0,Male,ECE,9.6,66.2,Yes,Not Placed,4.07
+S0060,Student_60,22.0,Female,,5.31,57.7,Yes,Not Placed,5.0
+S0062,Student_62,24.0,Female,,9.03,85.8,No,Not Placed,8.81
+S0064,Student_64,18.0,Male,CSE,5.92,92.1,No,Placed,8.89
+S0065,Student_65,24.0,Female,MECH,6.05,69.2,No,,7.06
+S0066,Student_66,19.0,Female,,6.85,93.7,,Placed,11.67
+S0067,Student_67,21.0,Male,CSE,7.42,88.0,No,Not Placed,17.03
+S0069,Student_69,21.0,Male,MECH,6.84,41.3,Yes,,19.02
+S0070,Student_70,23.0,Male,ECE,7.31,56.1,,Not Placed,17.85
+S0071,Student_71,19.0,,,8.74,72.5,Yes,,5.75
+S0072,Student_72,,Female,CIVIL,5.18,,,Not Placed,16.37
+S0073,Student_73,18.0,Female,CSE,6.26,55.5,,Placed,12.77
+S0074,Student_74,19.0,Female,ECE,8.57,48.4,Yes,,12.63
+S0075,Student_75,22.0,Male,ECE,9.48,90.1,No,,9.65
+S0076,Student_76,19.0,,CIVIL,7.56,,No,Not Placed,11.52
+S0077,Student_77,21.0,Male,CSE,7.66,71.5,No,,9.75
+S0081,Student_81,24.0,Male,ECE,6.21,94.9,Yes,Not Placed,12.05
+S0082,Student_82,21.0,,CSE,6.35,47.1,No,Placed,15.26
+S0083,Student_83,22.0,Female,ECE,6.89,,No,Not Placed,5.4
+S0084,Student_84,25.0,Male,CSE,5.1,56.4,,,6.6
+S0085,Student_85,24.0,Male,ECE,6.61,73.3,,Placed,16.92
+S0086,Student_86,20.0,Male,MECH,6.06,79.1,,,8.48
+S0087,Student_87,23.0,Female,ECE,6.64,89.8,Yes,Placed,3.39
+S0088,Student_88,18.0,Male,ECE,5.6,52.4,No,Not Placed,5.61
+S0089,Student_89,21.0,Male,CSE,9.45,,Yes,Placed,6.8
+S0090,Student_90,19.0,,CSE,7.97,,Yes,Placed,19.27
+S0091,Student_91,25.0,Male,CSE,8.4,94.0,,,12.74
+S0092,Student_92,21.0,Male,ECE,8.95,92.4,Yes,,18.86
+S0093,Student_93,19.0,Male,MECH,7.49,75.8,Yes,Not Placed,12.78
+S0094,Student_94,23.0,Female,CSE,5.43,76.0,Yes,Placed,11.15
+S0095,Student_95,23.0,,CSE,7.69,,No,Placed,8.33
+S0096,Student_96,23.0,Male,ECE,7.93,50.5,No,Placed,13.31
+S0097,Student_97,19.0,Female,CIVIL,8.73,94.9,No,Not Placed,5.37
+S0098,Student_98,21.0,Male,CSE,7.16,65.1,,Not Placed,18.27
+S0099,Student_99,23.0,,,5.64,63.0,Yes,Not Placed,17.1
+S0100,Student_100,22.0,Female,,6.42,71.1,Yes,Not Placed,8.4
+S0101,Student_101,24.0,,CSE,6.82,42.8,Yes,Not Placed,19.2
+S0102,Student_102,19.0,Male,CSE,8.23,50.0,No,,17.03
+S0103,Student_103,19.0,Female,CIVIL,7.85,84.3,No,Placed,14.33
+S0104,Student_104,21.0,Male,CIVIL,6.78,45.0,No,Placed,5.07
+S0105,Student_105,19.0,Male,ECE,9.93,76.2,Yes,Placed,11.13
+S0106,Student_106,19.0,Male,CIVIL,8.03,,No,Placed,11.6
+S0107,Student_107,23.0,Female,,6.19,63.4,Yes,Placed,6.95
+S0108,Student_108,21.0,Female,MECH,5.51,57.3,Yes,Placed,4.36
+S0109,Student_109,23.0,,CSE,5.76,61.3,,Placed,16.2
+S0110,Student_110,24.0,,CIVIL,6.23,,,Placed,5.07
+S0111,Student_111,25.0,Male,ECE,5.8,57.8,Yes,,13.1
+S0112,Student_112,24.0,Female,,5.93,74.0,No,Placed,18.92
+S0113,Student_113,25.0,Male,MECH,6.43,68.6,No,,17.89
+S0115,Student_115,24.0,,ECE,9.48,96.2,,Placed,17.47
+S0117,Student_117,18.0,,,7.62,52.9,,Not Placed,3.3
+S0118,Student_118,23.0,Male,ECE,7.05,41.9,No,Not Placed,13.24
+S0119,Student_119,25.0,Female,MECH,9.91,55.7,No,,9.2
+S0120,Student_120,22.0,Male,CSE,5.56,75.7,Yes,Not Placed,9.57
+S0121,Student_121,25.0,Female,CSE,6.99,43.1,No,Not Placed,12.6
+S0123,Student_123,19.0,,CIVIL,9.33,75.8,Yes,Placed,6.6
+S0124,Student_124,24.0,Male,ECE,9.09,60.1,No,Placed,11.24
+S0125,Student_125,22.0,Male,ECE,6.29,86.3,No,,15.82
+S0127,Student_127,19.0,Male,CIVIL,8.34,44.5,Yes,Placed,8.06
+S0128,Student_128,18.0,Female,CSE,9.65,83.7,Yes,,10.32
+S0129,Student_129,21.0,Female,,7.78,69.7,No,Placed,5.9
+S0130,Student_130,21.0,Male,CSE,7.86,81.3,,Not Placed,4.27
+S0131,Student_131,21.0,Female,,6.4,66.1,,Not Placed,16.31
+S0133,Student_133,18.0,Male,MECH,5.94,89.1,Yes,Placed,6.02
+S0134,Student_134,,Female,CSE,6.62,88.0,,Placed,14.76
+S0135,Student_135,24.0,Female,CIVIL,7.13,81.7,Yes,,13.51
+S0136,Student_136,22.0,Female,ECE,7.54,56.3,,Placed,13.76
+S0137,Student_137,18.0,Male,CSE,6.21,75.4,No,Not Placed,6.89
+S0139,Student_139,,Male,CIVIL,8.05,45.5,Yes,,6.75
+S0140,Student_140,,Male,CSE,6.44,95.0,,Placed,5.95
+S0141,Student_141,25.0,,CSE,7.91,48.2,Yes,,14.15
+S0142,Student_142,18.0,Female,CSE,5.77,97.0,Yes,Placed,17.42
+S0143,Student_143,21.0,Female,ECE,7.41,66.8,No,Placed,15.31
+S0144,Student_144,25.0,Male,CSE,7.66,51.1,Yes,Placed,16.47
+S0145,Student_145,25.0,Female,ECE,5.26,72.5,Yes,Placed,9.88
+S0146,Student_146,24.0,Male,ECE,6.68,92.4,Yes,Placed,14.12
+S0147,Student_147,20.0,,CIVIL,5.67,83.9,Yes,,9.02
+S0148,Student_148,20.0,Female,CSE,5.32,88.4,Yes,Not Placed,11.93
+S0149,Student_149,18.0,Female,CSE,9.95,79.5,No,Not Placed,11.19
+S0151,Student_151,,Female,,9.05,,No,,9.58
+S0152,Student_152,20.0,,CSE,6.27,55.0,No,Not Placed,19.38
+S0153,Student_153,,Female,ECE,8.41,69.4,Yes,Not Placed,7.23
+S0154,Student_154,20.0,Male,CSE,8.8,53.3,No,Not Placed,5.27
+S0155,Student_155,22.0,Female,MECH,7.98,99.3,No,Not Placed,10.12
+S0156,Student_156,19.0,Male,CIVIL,7.36,96.6,No,Not Placed,16.44
+S0157,Student_157,24.0,Female,CSE,7.06,42.4,Yes,Placed,12.9
+S0158,Student_158,19.0,Female,CIVIL,6.74,82.3,No,,14.58
+S0160,Student_160,21.0,Male,MECH,9.15,50.8,Yes,Not Placed,13.52
+S0162,Student_162,18.0,Female,CSE,5.62,94.9,,Not Placed,17.18
+S0163,Student_163,25.0,,ECE,8.65,42.0,Yes,Placed,13.7
+S0164,Student_164,21.0,Female,,9.69,81.8,,Placed,6.38
+S0165,Student_165,19.0,Female,CSE,5.91,57.8,No,Not Placed,4.1
+S0166,Student_166,18.0,Male,CSE,5.33,95.5,No,Placed,3.72
+S0167,Student_167,25.0,Female,ECE,8.71,98.3,No,Placed,9.31
+S0168,Student_168,24.0,Female,,7.87,96.7,No,Not Placed,7.52
+S0169,Student_169,24.0,Male,,9.21,68.5,No,Placed,13.98
+S0170,Student_170,23.0,Female,CSE,5.7,91.7,No,,11.49
+S0171,Student_171,25.0,,CSE,8.98,90.7,No,,7.52
+S0172,Student_172,22.0,Male,ECE,6.01,59.1,No,,5.54
+S0173,Student_173,20.0,,ECE,5.82,89.7,No,,5.16
+S0175,Student_175,25.0,Female,,9.07,75.8,Yes,Not Placed,7.14
+S0176,Student_176,23.0,Female,CSE,8.33,53.8,,Not Placed,14.08
+S0177,Student_177,20.0,,MECH,7.62,47.2,Yes,,16.78
+S0178,Student_178,20.0,Female,CIVIL,6.79,44.6,Yes,,13.44
+S0179,Student_179,18.0,,ECE,9.39,81.8,Yes,Placed,17.61
+S0180,Student_180,20.0,Female,ECE,6.96,60.4,Yes,Placed,9.67
+S0182,Student_182,24.0,Female,CIVIL,7.2,43.9,No,,5.26
+S0183,Student_183,23.0,,CSE,6.88,58.9,No,,4.74
+S0184,Student_184,20.0,Female,ECE,7.31,72.4,No,,14.2
+S0185,Student_185,18.0,Female,CIVIL,6.51,,No,Placed,19.03
+S0186,Student_186,22.0,Female,CIVIL,8.74,59.1,No,,16.75
+S0187,Student_187,19.0,Male,ECE,7.51,77.6,Yes,Placed,4.3
+S0188,Student_188,24.0,Male,ECE,6.16,93.2,Yes,,7.75
+S0189,Student_189,24.0,Male,CIVIL,9.5,77.0,No,,18.82
+S0190,Student_190,23.0,Female,ECE,6.92,54.0,No,,7.3
+S0191,Student_191,24.0,Female,CIVIL,7.72,41.5,No,Placed,16.28
+S0192,Student_192,20.0,Female,CIVIL,9.53,92.2,No,Placed,17.03
+S0193,Student_193,18.0,,CSE,8.12,41.3,Yes,Not Placed,11.42
+S0194,Student_194,24.0,Female,CSE,5.58,92.5,Yes,,9.57
+S0195,Student_195,,,CIVIL,9.7,71.7,No,Not Placed,10.65
+S0196,Student_196,19.0,Male,MECH,8.14,96.3,No,Not Placed,6.86
+S0197,Student_197,19.0,Female,ECE,6.67,87.9,Yes,Placed,18.12
+S0199,Student_199,22.0,Male,CSE,8.97,61.0,No,Not Placed,18.0
+S0200,Student_200,20.0,Female,CSE,8.1,86.0,No,,4.8
+S0201,Student_201,,Female,CSE,7.67,64.1,,Placed,19.8
+S0202,Student_202,25.0,Male,CSE,9.47,68.8,Yes,,10.54
+S0203,Student_203,24.0,Female,CIVIL,8.94,77.7,,,3.81
+S0205,Student_205,21.0,,CIVIL,6.56,99.0,No,Not Placed,15.69
+S0206,Student_206,22.0,,CSE,6.24,86.1,Yes,Not Placed,14.2
+S0207,Student_207,25.0,Male,CSE,8.72,65.1,No,Not Placed,16.64
+S0208,Student_208,21.0,,ECE,5.17,65.3,,Placed,4.79
+S0209,Student_209,23.0,,MECH,7.85,84.3,,Placed,3.6
+S0210,Student_210,22.0,,CSE,8.81,54.3,,Not Placed,11.65
+S0211,Student_211,24.0,Male,ECE,9.38,46.6,Yes,Placed,9.59
+S0212,Student_212,24.0,Female,ECE,6.71,61.3,No,Not Placed,10.85
+S0214,Student_214,24.0,Male,CSE,5.55,57.8,No,,19.5
+S0215,Student_215,20.0,,,9.23,54.0,Yes,,19.02
+S0216,Student_216,22.0,Male,CSE,5.64,42.5,,Not Placed,16.33
+S0217,Student_217,21.0,,ECE,6.99,41.1,Yes,,9.03
+S0219,Student_219,25.0,,ECE,5.75,65.7,Yes,,12.34
+S0220,Student_220,24.0,Male,ECE,6.15,63.1,No,,17.12
+S0221,Student_221,20.0,Female,MECH,8.61,80.8,No,,4.17
+S0222,Student_222,20.0,,CSE,8.6,53.1,Yes,Placed,10.21
+S0223,Student_223,23.0,Female,CSE,8.21,97.0,Yes,Not Placed,4.4
+S0224,Student_224,21.0,Female,,8.47,87.2,,Placed,0.1
+S0225,Student_225,19.0,Female,CSE,7.71,45.4,,Not Placed,18.28
+S0227,Student_227,22.0,Female,CSE,6.73,92.7,No,,6.87
+S0228,Student_228,23.0,Male,ECE,5.91,96.7,Yes,Not Placed,19.59
+S0229,Student_229,18.0,,,9.54,68.0,,Placed,14.34
+S0230,Student_230,22.0,Female,CSE,7.92,76.8,No,Placed,3.18
+S0231,Student_231,23.0,Female,MECH,7.0,50.0,,Not Placed,7.34
+S0232,Student_232,21.0,,CSE,7.31,99.5,No,,7.43
+S0235,Student_235,21.0,Female,CSE,7.93,79.0,No,,11.13
+S0236,Student_236,21.0,Female,ECE,7.53,76.5,No,Not Placed,18.23
+S0237,Student_237,23.0,Female,MECH,8.06,70.8,No,Not Placed,8.48
+S0238,Student_238,23.0,Male,MECH,5.09,53.8,No,Placed,5.13
+S0239,Student_239,20.0,Female,CSE,9.36,50.6,No,Not Placed,11.06
+S0240,Student_240,25.0,Male,CSE,9.66,53.2,Yes,Placed,4.94
+S0245,Student_245,24.0,Male,,5.76,98.1,,Not Placed,5.66
+S0246,Student_246,23.0,Female,CSE,7.88,93.0,No,Placed,3.74
+S0247,Student_247,18.0,Male,CSE,8.03,95.7,No,Placed,4.88
+S0248,Student_248,18.0,Female,,7.12,99.7,No,Not Placed,13.18
+S0250,Student_250,20.0,Female,CIVIL,9.67,63.8,No,Not Placed,9.39
+S0251,Student_251,23.0,Male,CSE,9.63,85.5,No,,12.35
+S0252,Student_252,18.0,Female,CSE,7.25,81.8,Yes,Placed,9.61
+S0253,Student_253,21.0,Male,,5.57,49.2,Yes,Not Placed,5.78
+S0254,Student_254,22.0,Male,CSE,9.92,,No,,7.65
+S0255,Student_255,,,ECE,9.19,53.5,,,18.78
+S0256,Student_256,20.0,Male,MECH,5.62,53.4,No,Not Placed,14.49
+S0257,Student_257,24.0,Male,CSE,9.6,72.2,Yes,Placed,11.43
+S0258,Student_258,23.0,,,9.35,75.6,,Not Placed,3.22
+S0259,Student_259,25.0,Female,CSE,7.59,74.8,No,,19.87
+S0260,Student_260,20.0,Male,CSE,7.96,45.5,,Not Placed,14.41
+S0261,Student_261,18.0,Male,CSE,7.0,92.6,Yes,Placed,8.39
+S0262,Student_262,23.0,Male,ECE,5.27,55.9,Yes,,17.95
+S0263,Student_263,22.0,Female,ECE,6.68,47.8,No,Not Placed,7.39
+S0264,Student_264,,Male,MECH,9.01,93.3,No,Placed,12.25
+S0265,Student_265,20.0,Female,CSE,5.02,97.3,No,,13.81
+S0266,Student_266,19.0,,CSE,6.67,91.7,No,Placed,6.76
+S0269,Student_269,24.0,Female,ECE,9.6,73.1,,Placed,12.48
+S0270,Student_270,,,CSE,6.73,45.2,,,6.07
+S0272,Student_272,25.0,Female,CSE,8.69,62.4,No,Placed,8.44
+S0273,Student_273,25.0,Male,CSE,7.26,55.6,,Not Placed,15.8
+S0274,Student_274,25.0,Male,CIVIL,6.12,83.4,Yes,Placed,7.58
+S0275,Student_275,18.0,Female,ECE,7.26,69.8,No,,12.17
+S0278,Student_278,23.0,Female,ECE,7.49,81.0,Yes,,14.65
+S0279,Student_279,18.0,Female,CIVIL,7.09,44.6,Yes,Not Placed,4.56
+S0280,Student_280,19.0,Female,,9.57,91.1,Yes,Placed,19.41
+S0281,Student_281,21.0,Male,,6.81,69.7,No,Not Placed,11.3
+S0283,Student_283,23.0,Female,ECE,8.16,75.5,Yes,Placed,8.82
+S0284,Student_284,24.0,Female,ECE,5.07,89.5,,Placed,10.03
+S0286,Student_286,20.0,Female,ECE,5.89,80.7,Yes,Placed,15.64
+S0288,Student_288,22.0,Male,MECH,5.74,56.0,No,,4.8
+S0290,Student_290,25.0,Female,CIVIL,5.43,87.8,Yes,Placed,4.59
+S0291,Student_291,18.0,Male,CSE,9.98,79.5,No,Not Placed,12.81
+S0292,Student_292,20.0,,ECE,7.51,91.0,Yes,,17.91
+S0293,Student_293,,,CIVIL,7.98,92.0,No,Not Placed,10.37
+S0294,Student_294,19.0,Male,CSE,5.34,82.5,,Not Placed,5.73
+S0295,Student_295,,Female,ECE,8.75,90.2,No,Placed,12.49
+S0296,Student_296,21.0,Female,ECE,6.05,81.8,No,,16.8
+S0297,Student_297,23.0,,MECH,9.49,,Yes,Placed,15.61
+S0298,Student_298,24.0,Male,CSE,6.03,77.1,Yes,Placed,17.98
+S0299,Student_299,,Male,CSE,5.95,85.2,,,7.72
+S0300,Student_300,25.0,Male,,5.18,49.5,No,,6.3
